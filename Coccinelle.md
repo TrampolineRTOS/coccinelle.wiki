@@ -1,0 +1,1 @@
+Coccinelle is a 2 wheeled robot project. The application software uses [Trampoline](https://github.com/TrampolineRTOS/trampoline).
